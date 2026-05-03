@@ -1,0 +1,4 @@
+#!/bin/sh
+
+MARKER="${TEMP:-/tmp}/ghd-protocol-hook-marker.txt"
+printf 'post-checkout:%s\n' "$(date 2>/dev/null || echo no-date)" >> "$MARKER"
